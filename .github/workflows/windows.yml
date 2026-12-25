@@ -1,9 +1,10 @@
-# يبني النسخة المحمولة على Windows حقيقي، ويختبرها، ثم ينشرها عند إضافة وسم مثل v1.0
+# يبني النسخة المحمولة على Windows حقيقي، ويختبرها، ثم يضيفها إلى الإصدار عند نشره
 name: Windows package
 on:
   push:
     branches: [main]
-    tags: ["v*"]
+  release:
+    types: [published]
   workflow_dispatch:
 permissions:
   contents: write
@@ -36,14 +37,14 @@ jobs:
           }
           exit 1
       - uses: actions/upload-artifact@v4
-        if: ${{ !startsWith(github.ref, 'refs/tags/') }}
+        if: github.event_name != 'release'
         with:
           name: mizan-windows
           path: out/mizan-windows.zip
           compression-level: 0
           retention-days: 7
-      - name: Publish the release
-        if: startsWith(github.ref, 'refs/tags/')
+      - name: Add the package to the release
+        if: github.event_name == 'release'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create $env:GITHUB_REF_NAME out/mizan-windows.zip --title "Mizan $env:GITHUB_REF_NAME" --notes-file docs/release.md
+        run: gh release upload $env:GITHUB_REF_NAME out/mizan-windows.zip --clobber
