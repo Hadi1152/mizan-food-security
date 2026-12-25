@@ -1,0 +1,13 @@
+{
+ "accessed": "2026-12-25",
+ "2025": {
+  "fao": {"low": 0.9, "high": 1.1, "source": "FAO", "url": "https://www.fao.org/syria/news/details/the-syrian-arab-republic--farmers-struggle-amid-worst-agricultural-crisis-in-decades/en"},
+  "ministry": {"value": 0.934183, "source": "وزارة الزراعة (نقلًا عن Enab Baladi)", "url": "https://english.enabbaladi.net/archives/2026/12/syrias-wheat-production-rises-292-in-2026/amp/"},
+  "area": {"value": 1.1, "source": "وزارة الزراعة (نقلًا عن Shafaq News)", "url": "https://shafaq.com/en/Middle-East/Cultivated-wheat-area-in-Syria-falls-13-in-2024-2025-season"}
+ },
+ "2026": {
+  "fao": {"low": 2.9, "high": 2.9, "source": "FAO GIEWS، 7 كانون الأول 2026", "url": "https://www.fao.org/giews/countrybrief/country.jsp?code=SYR&lang=en"},
+  "ministry": {"value": 3.662075, "source": "وزارة الزراعة (نقلًا عن Enab Baladi)", "url": "https://english.enabbaladi.net/archives/2026/12/syrias-wheat-production-rises-292-in-2026/amp/"},
+  "area": {"value": 1.48, "source": "وزارة الزراعة (نقلًا عن Enab Baladi)", "url": "https://english.enabbaladi.net/archives/2026/12/syrias-wheat-production-rises-292-in-2026/amp/"}
+ }
+}
